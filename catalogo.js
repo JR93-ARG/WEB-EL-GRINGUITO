@@ -1,5 +1,5 @@
-// Librería El Gringuito — generado 2026-12-25 16:11
-window.JR_VERSION = "2026-12-25 16:11";
+// Librería El Gringuito — generado 2026-12-26 16:05
+window.JR_VERSION = "2026-12-26 16:05";
 window.MARCA = window.MARCA || {"nombre":"Librería El Gringuito","nombre_corto":"El Gringuito","sitio":"https://www.elgringuito.com","whatsapp":"5493816307688","whatsapp_ver":"381 630-7688","alias":"LSALVADOR.NX","link_mp":"","prefijo":"GR-"};
 
 
